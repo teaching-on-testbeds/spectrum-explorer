@@ -1,0 +1,284 @@
+{
+    "version": 8,
+    "receiver_name": "COSMOS Spectrum Explorer",
+    "receiver_location": "New York, New York",
+    "receiver_asl": 75,
+    "receiver_gps": {
+        "lat": 40.8096,
+        "lon": -73.9598
+    },
+    "locator": "FN30at",
+    "photo_title": "COSMOS Spectrum Explorer",
+    "sdrs": {
+        "usrp-2974": {
+            "name": "",
+            "type": "uhd",
+            "enabled": true,
+            "device": "driver=uhd,type=x300,resource=RIO0",
+            "antenna": "RX2",
+            "profiles": {
+                "fm-lower": {
+                    "name": "83–103 MHz FM radio",
+                    "center_freq": 93000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 100300000,
+                    "start_mod": "wfm",
+                    "tuning_step": "5000"
+                },
+                "fm-upper": {
+                    "name": "93–113 MHz FM radio",
+                    "center_freq": 103000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 106700000,
+                    "start_mod": "wfm",
+                    "tuning_step": "5000"
+                },
+                "air-tower": {
+                    "name": "115–120 MHz Aircraft",
+                    "center_freq": 117750000,
+                    "samp_rate": 5000000,
+                    "rf_gain": 15,
+                    "start_freq": 118700000,
+                    "start_mod": "am",
+                    "tuning_step": "25000"
+                },
+                "air-atis": {
+                    "name": "121–126 MHz Aircraft",
+                    "center_freq": 123500000,
+                    "samp_rate": 5000000,
+                    "rf_gain": 15,
+                    "start_freq": 125950000,
+                    "start_mod": "am",
+                    "tuning_step": "25000"
+                },
+                "air-mid": {
+                    "name": "126–131 MHz Aircraft",
+                    "center_freq": 128500000,
+                    "samp_rate": 5000000,
+                    "rf_gain": 15,
+                    "start_freq": 128500000,
+                    "start_mod": "am",
+                    "tuning_step": "25000"
+                },
+                "air-upper": {
+                    "name": "131–137 MHz Aircraft",
+                    "center_freq": 134250000,
+                    "samp_rate": 6250000,
+                    "rf_gain": 15,
+                    "start_freq": 132650000,
+                    "start_mod": "am",
+                    "tuning_step": "25000"
+                },
+                "2m": {
+                    "name": "143–148 MHz Ham radio",
+                    "center_freq": 145500000,
+                    "samp_rate": 5000000,
+                    "rf_gain": 15,
+                    "start_freq": 146520000,
+                    "start_mod": "nfm",
+                    "tuning_step": "5000"
+                },
+                "vhf-mobile": {
+                    "name": "153–158 MHz Two-way radio",
+                    "center_freq": 155500000,
+                    "samp_rate": 5000000,
+                    "rf_gain": 15,
+                    "start_freq": 155837500,
+                    "start_mod": "nfm",
+                    "tuning_step": "2500"
+                },
+                "noaa": {
+                    "name": "159–164 MHz NOAA weather",
+                    "center_freq": 161750000,
+                    "samp_rate": 5000000,
+                    "rf_gain": 15,
+                    "start_freq": 162550000,
+                    "start_mod": "nfm",
+                    "tuning_step": "25000"
+                },
+                "433": {
+                    "name": "424–444 MHz 433 devices",
+                    "center_freq": 433920000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 433920000,
+                    "start_mod": "ism",
+                    "tuning_step": "25000"
+                },
+                "70cm": {
+                    "name": "430–450 MHz Ham radio",
+                    "center_freq": 440000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 445575000,
+                    "start_mod": "nfm",
+                    "tuning_step": "25000"
+                },
+                "uhf-business": {
+                    "name": "450–470 MHz Two-way radio",
+                    "center_freq": 460000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 453375000,
+                    "start_mod": "nfm",
+                    "tuning_step": "12500"
+                },
+                "tv": {
+                    "name": "590–610 MHz Digital TV",
+                    "center_freq": 600000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 596310000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "cell600": {
+                    "name": "610–660 MHz 5G/LTE",
+                    "center_freq": 635000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 635000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "lte700": {
+                    "name": "741–761 MHz LTE cellular",
+                    "center_freq": 751000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 751000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "ps700": {
+                    "name": "767–777 MHz Public safety",
+                    "center_freq": 772000000,
+                    "samp_rate": 10000000,
+                    "rf_gain": 15,
+                    "start_freq": 774150000,
+                    "start_mod": "nfm",
+                    "tuning_step": "12500"
+                },
+                "ps800": {
+                    "name": "851–861 MHz Trunked radio",
+                    "center_freq": 856000000,
+                    "samp_rate": 10000000,
+                    "rf_gain": 15,
+                    "start_freq": 858487500,
+                    "start_mod": "nfm",
+                    "tuning_step": "12500"
+                },
+                "915": {
+                    "name": "905–925 MHz 915 devices",
+                    "center_freq": 915000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 915000000,
+                    "start_mod": "ism",
+                    "tuning_step": "25000"
+                },
+                "scada": {
+                    "name": "930–940 MHz Business data",
+                    "center_freq": 935000000,
+                    "samp_rate": 10000000,
+                    "rf_gain": 15,
+                    "start_freq": 936337500,
+                    "start_mod": "nfm",
+                    "tuning_step": "12500"
+                },
+                "uat": {
+                    "name": "973–983 MHz Aircraft UAT",
+                    "center_freq": 978000000,
+                    "samp_rate": 10000000,
+                    "rf_gain": 15,
+                    "start_freq": 978000000,
+                    "start_mod": "uat",
+                    "tuning_step": "25000"
+                },
+                "adsb": {
+                    "name": "1080–1100 MHz Aircraft ADS-B",
+                    "center_freq": 1090000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 1090000000,
+                    "start_mod": "adsb",
+                    "tuning_step": "25000"
+                },
+                "pcs": {
+                    "name": "1935–1985 MHz Cellular",
+                    "center_freq": 1960000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 1960000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "aws": {
+                    "name": "2110–2160 MHz Cellular",
+                    "center_freq": 2135000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 2135000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "sdars": {
+                    "name": "2320–2340 MHz Satellite radio",
+                    "center_freq": 2330000000,
+                    "samp_rate": 20000000,
+                    "rf_gain": 15,
+                    "start_freq": 2330000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "wifi24": {
+                    "name": "2412–2462 MHz Wi-Fi",
+                    "center_freq": 2437000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 2437000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "n41": {
+                    "name": "2570–2620 MHz 5G",
+                    "center_freq": 2595000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 2595000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "cbrs": {
+                    "name": "3595–3645 MHz CBRS",
+                    "center_freq": 3620000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 3620000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "cband": {
+                    "name": "3725–3775 MHz 5G C-band",
+                    "center_freq": 3750000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 3750000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                },
+                "wifi5": {
+                    "name": "5180–5230 MHz Wi-Fi",
+                    "center_freq": 5205000000,
+                    "samp_rate": 50000000,
+                    "rf_gain": 15,
+                    "start_freq": 5205000000,
+                    "start_mod": "iq",
+                    "tuning_step": "100000"
+                }
+            }
+        }
+    }
+}
